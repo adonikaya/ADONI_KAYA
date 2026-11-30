@@ -397,10 +397,7 @@ function HomePageContent() {
 
               {/* Tagline */}
               <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-brand-charcoal font-serifGujarati leading-tight tracking-tight">
-                ગુજરાતી ડિઝાઇન <br className="hidden sm:inline" />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-saffron via-brand-maroon to-brand-goldDark">
-                  હવે સૌ માટે સરળ!
-                </span>
+                મફત ગુજરાતી શ્રદ્ધાંજલિ અને બેસણું કાર્ડ મેકર
               </h1>
 
               <p className="text-base sm:text-lg text-gray-600 font-gujarati max-w-2xl mx-auto leading-relaxed">

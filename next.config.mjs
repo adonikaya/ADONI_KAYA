@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
-const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1] || '';
+const repositoryName =
+  process.env.GITHUB_REPOSITORY?.split('/')[1] || 'ADONI_KAYA';
 
 const nextConfig = {
   reactStrictMode: true,

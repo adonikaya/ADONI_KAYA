@@ -1,0 +1,18 @@
+{
+  "name": "અડોણી કાયા (ADONI KAYA)",
+  "short_name": "ADONI KAYA",
+  "description": "Free Gujarati Shradhanjali and Besna card maker",
+  "start_url": "/ADONI_KAYA/",
+  "scope": "/ADONI_KAYA/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#7b1e2b",
+  "icons": [
+    {
+      "src": "/ADONI_KAYA/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

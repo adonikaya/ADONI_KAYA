@@ -8,11 +8,11 @@ const organizationId = `${siteUrl}/#organization`;
 
 export const metadata: Metadata = {
   title: {
-    default: 'ADONI KAYA | Free Gujarati Shradhanjali & Besna Card Maker',
+    default: 'Adoni Kaya | Free Shradhanjali & Besna Maker',
     template: '%s | ADONI KAYA',
   },
   description:
-    'Create Gujarati Shradhanjali and Besna cards online for free. Choose a design, add details, and download without login or registration.',
+    'Create beautiful Gujarati Shradhanjali and Besna cards online for free with ADONI KAYA. Choose elegant templates, add photos and family details, preview your design, and download high-quality cards without login.',
   authors: [{ name: 'Adoni Kaya Team' }],
   creator: 'Adoni Kaya',
   publisher: 'Adoni Kaya',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: `${siteUrl}/`,
   },
   openGraph: {
-    title: 'ADONI KAYA | Free Gujarati Shradhanjali & Besna Card Maker',
+    title: 'Adoni Kaya | Free Shradhanjali & Besna Maker',
     description:
-      'Create beautiful Gujarati Shradhanjali and Besna cards online for free. No login, registration, or payment required.',
+      'Create beautiful Gujarati Shradhanjali and Besna cards online for free with ADONI KAYA. Choose elegant templates, add photos and family details, preview your design, and download high-quality cards without login.',
     url: `${siteUrl}/`,
     siteName: 'અડોણી કાયા (ADONI KAYA)',
     locale: 'gu_IN',
@@ -31,17 +31,23 @@ export const metadata: Metadata = {
     images: [
       {
         url: `${siteUrl}/icon.svg`,
-        alt: 'ADONI KAYA Gujarati logo',
+        alt: 'ADONI KAYA - Gujarati Shradhanjali and Besna Maker',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ADONI KAYA | Free Gujarati Shradhanjali & Besna Card Maker',
+    title: 'Adoni Kaya | Free Shradhanjali & Besna Maker',
     description:
-      'Create Gujarati Shradhanjali and Besna cards online for free. No login or registration required.',
+      'Create beautiful Gujarati Shradhanjali and Besna cards online for free. Choose templates, add photos and family details, preview, and download without login.',
     images: [`${siteUrl}/icon.svg`],
   },
+  icons: {
+    icon: [
+      { url: `${siteUrl}/icon.svg`, type: 'image/svg+xml' },
+    ],
+  },
+  manifest: `${siteUrl}/site.webmanifest`,
   robots: {
     index: true,
     follow: true,
@@ -70,10 +76,13 @@ const jsonLd = {
       '@type': 'Organization',
       '@id': organizationId,
       name: 'અડોણી કાયા (ADONI KAYA)',
+      alternateName: 'ADONI KAYA',
       url: `${siteUrl}/`,
       logo: `${siteUrl}/icon.svg`,
       slogan: 'ગુજરાતી ડિઝાઇન હવે સૌ માટે સરળ!',
       sameAs: ['https://www.instagram.com/adoni_kaya/'],
+      description:
+        'ADONI KAYA (અડોણી કાયા) is a free, Gujarati-first online platform that helps people create personalized Shradhanjali and Besna memorial cards.',
     },
     {
       '@type': 'WebApplication',
