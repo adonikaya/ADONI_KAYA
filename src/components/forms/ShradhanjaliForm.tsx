@@ -196,7 +196,7 @@ export const ShradhanjaliForm: React.FC<ShradhanjaliFormProps> = ({
                 <div className="w-28 h-28 rounded-full overflow-hidden border-4 border-brand-gold shadow-md relative bg-gray-100 flex items-center justify-center">
                   <img
                     src={photoPreview}
-                    alt="Deceased Preview"
+                    alt="સ્વર્ગસ્થનો ફોટો"
                     className="object-cover w-full h-full transition-transform"
                     style={{ transform: `scale(${photoScale})` }}
                   />

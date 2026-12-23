@@ -6,7 +6,7 @@ const pageUrl = `${siteUrl}/privacy-policy/`;
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'Read how ADONI KAYA handles card details, uploaded photographs, browser storage, optional analytics, and third-party services.',
+    'Read how ADONI KAYA handles card details, selected photographs, browser storage, optional analytics, and third-party services.',
   alternates: { canonical: pageUrl },
   openGraph: {
     title: 'Privacy Policy | ADONI KAYA',
@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
           ગોપનીયતા નીતિ
         </h1>
         <p className="font-gujarati leading-8 text-gray-700" lang="gu">
-          આ નીતિ અડોણી કાયા કાર્ડ બનાવવાની એપ્લિકેશન દ્વારા માહિતી કેવી રીતે વપરાય છે તે સમજાવે
+          આ નીતિમાં અડોણી કાયા કાર્ડ બનાવવાની એપ્લિકેશનમાં માહિતીનો ઉપયોગ કેવી રીતે થાય છે તે સમજાવ્યું
           છે. વેબસાઇટ GitHub Pages પર હોસ્ટ થાય છે; હોસ્ટિંગ પ્રદાતાની તકનીકી પ્રક્રિયા
           એપ્લિકેશનની પ્રક્રિયાથી અલગ છે.
         </p>
@@ -46,9 +46,9 @@ export default function PrivacyPolicyPage() {
         </h2>
         <p className="font-gujarati leading-8 text-gray-700" lang="gu">
           કાર્ડમાં દાખલ કરેલી વિગતો—જેમ કે નામ, તારીખ, ફોન નંબર, સ્થળ, પરિવારનાં નામ અને
-          સંદેશ—બ્રાઉઝરમાં જ કાર્ડ તૈયાર કરવા માટે વપરાય છે. પસંદ કરેલો ફોટો બ્રાઉઝરમાં વાંચી,
-          ક્રોપ કરી અને કાર્ડ પર રેન્ડર થાય છે. તપાસેલી એપ્લિકેશનમાં આ કાર્ડની વિગતો અથવા ફોટા
-          એપ્લિકેશન સર્વર પર મોકલતી કે સર્વર ડેટાબેઝમાં સાચવતી સુવિધા નથી.
+          સંદેશ—બ્રાઉઝરમાં જ કાર્ડ તૈયાર કરવા માટે વપરાય છે. પસંદ કરેલો ફોટો બ્રાઉઝરમાં વાંચીને,
+          કાપછાંટ કરીને કાર્ડ પર ગોઠવાય છે. હાલની એપ્લિકેશન કાર્ડની વિગતો કે ફોટા અડોણી કાયા
+          એપ્લિકેશનના સર્વર પર મોકલતી નથી અને સર્વર ડેટાબેઝમાં સંગ્રહતી નથી.
         </p>
         <p className="leading-7 text-gray-700" lang="en">
           Card details and selected photographs are used by the browser to compose and export
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
           બ્રાઉઝરમાં ડ્રાફ્ટ સાચવવો
         </h2>
         <p className="font-gujarati leading-8 text-gray-700" lang="gu">
-          ફરીથી કામ ચાલુ રાખવા માટે એપ્લિકેશન ડ્રાફ્ટને બ્રાઉઝરના localStorage માં સાચવે છે.
+          ફરીથી કામ ચાલુ રાખવા માટે એપ્લિકેશન ડ્રાફ્ટને બ્રાઉઝરના localStorageમાં સાચવે છે.
           તેમાં દાખલ કરેલી કાર્ડ વિગતો અને ક્રોપ કરેલો ફોટો હોઈ શકે છે. આ માહિતી પેજ રિફ્રેશ
           કર્યા પછી અથવા બ્રાઉઝર બંધ કરીને ફરી ખોલ્યા પછી પણ તે જ બ્રાઉઝર પ્રોફાઇલમાં રહી શકે
           છે. નવું કાર્ડ શરૂ કરતાં પહેલાંનો ડ્રાફ્ટ બદલાય છે; સંપૂર્ણપણે દૂર કરવા માટે તમારા
@@ -86,20 +86,21 @@ export default function PrivacyPolicyPage() {
         </h2>
         <p className="font-gujarati leading-8 text-gray-700" lang="gu">
           જો કોઈ બિલ્ડમાં Google Apps Script analytics endpoint ગોઠવાયેલો હોય, તો એપ્લિકેશન
-          ઘટના સમય, workflow પ્રકાર, પસંદ કરેલું ટેમ્પલેટ, પગલું, ઉપકરણનો સામાન્ય પ્રકાર,
-          બ્રાઉઝરમાં બનાવાયેલ રેન્ડમ session ID અને ડાઉનલોડ ફોર્મેટ/સ્થિતિ જેવા ઉપયોગ આંકડા
-          મોકલી શકે છે. આ payload માં કાર્ડનાં નામ, ફોટા, સંદેશા, ફોન નંબર કે સ્થળ સામેલ નથી.
+          ઘટનાનો સમય અને પ્રકાર, workflow પ્રકાર, પસંદ કરેલા ટેમ્પલેટની ઓળખ, પગલું, ઉપકરણનો
+          સામાન્ય પ્રકાર, localStorageમાં રાખેલી રેન્ડમ browser ID, ડાઉનલોડ ફોર્મેટ અને સ્થિતિ,
+          તથા ભૂલનો પ્રકાર જેવા ઉપયોગ આંકડા મોકલી શકે છે. આ payloadમાં કાર્ડનાં નામ, ફોટા,
+          સંદેશા, ફોન નંબર કે સ્થળ સામેલ નથી.
           આ ગોઠવણી ન હોય તો એપ્લિકેશન આ analytics મોકલતી નથી. અત્યારે GitHub Pages deploy
           workflow આ endpoint ગોઠવતું નથી.
         </p>
         <p className="leading-7 text-gray-700" lang="en">
           If a build is configured with a Google Apps Script analytics endpoint, limited usage
-          events may be sent to that Google service: event time, workflow type, selected
-          template, step, broad device category, a randomly generated browser session ID, and
-          export format/status. The event payload excludes card names, photographs, messages,
-          phone numbers, and venue details. Without that configuration, the application does
-          not send these analytics events. The current GitHub Pages deployment workflow does
-          not configure the endpoint.
+          events may be sent to that Google service: event time and type, workflow type,
+          selected template ID, step, broad device category, a randomly generated browser ID
+          stored in localStorage, export format and status, and an error category. The event
+          payload excludes card names, photographs, messages, phone numbers, and venue details.
+          Without that configuration, the application does not send these analytics events.
+          The current GitHub Pages deployment workflow does not configure the endpoint.
         </p>
       </section>
 

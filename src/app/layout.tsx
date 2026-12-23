@@ -70,6 +70,8 @@ const jsonLd = {
       url: `${siteUrl}/`,
       name: 'અડોણી કાયા (ADONI KAYA)',
       inLanguage: 'gu',
+      description:
+        'A free Gujarati online platform for creating Shradhanjali, Besna, and anniversary remembrance cards.',
       publisher: { '@id': organizationId },
     },
     {
@@ -95,13 +97,18 @@ const jsonLd = {
       url: `${siteUrl}/`,
       publisher: { '@id': organizationId },
       description:
-        'Create Gujarati Shradhanjali, Besna, and Punyatithi cards in a web browser.',
+        'Create Gujarati Shradhanjali, Besna, and anniversary remembrance cards in a web browser.',
       offers: {
         '@type': 'Offer',
         price: '0',
         priceCurrency: 'INR',
       },
       featureList: [
+        'Gujarati Shradhanjali cards',
+        'Gujarati Besna cards',
+        'Anniversary remembrance cards',
+        'Browser-based photo cropping and card preview',
+        'PNG, JPG, and PDF downloads',
       ],
     },
   ],

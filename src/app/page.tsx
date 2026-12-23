@@ -722,11 +722,12 @@ export default function HomePage() {
       fallback={
         <div className="mx-auto max-w-4xl space-y-5 px-4 py-16 text-center sm:px-6">
           <h1 className="font-serifGujarati text-3xl font-black text-brand-maroon sm:text-5xl">
-            Free Gujarati Shradhanjali and Besna Card Maker
+            મફત ગુજરાતી શ્રદ્ધાંજલિ અને બેસણું કાર્ડ મેકર
           </h1>
           <p className="font-gujarati leading-8 text-gray-700">
-            અડોણી કાયા પર ગુજરાતી શ્રદ્ધાંજલિ અને બેસણું કાર્ડ મફતમાં બનાવો. ડિઝાઇન પસંદ કરો,
-            વિગતો ઉમેરો અને PNG, JPG અથવા PDF રૂપે ડાઉનલોડ કરો.
+            અડોણી કાયા (ADONI KAYA) પર શ્રદ્ધાંજલિ, બેસણું અને વાર્ષિક પુણ્યતિથિ માટે ગુજરાતી
+            કાર્ડ બનાવો. ડિઝાઇન પસંદ કરો, વિગતો અને ફોટો ઉમેરો, પૂર્વદર્શન જુઓ અને PNG, JPG
+            અથવા PDF રૂપે મફતમાં ડાઉનલોડ કરો. લૉગિનની જરૂર નથી.
           </p>
           <nav aria-label="Card maker guides" className="flex flex-wrap justify-center gap-4">
             <Link className="text-brand-saffron underline" href="/shradhanjali-maker/">

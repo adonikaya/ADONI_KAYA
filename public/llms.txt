@@ -1,15 +1,19 @@
 # ADONI KAYA (અડોણી કાયા)
 
-ADONI KAYA is a free Gujarati-language online memorial card creation platform.
-It is a Gujarati-first browser application for creating personalized Shradhanjali
-and Besna memorial cards. Users can choose templates, enter remembrance details,
-add and crop photographs, add family names, preview designs, and export PNG, JPG,
-or PDF cards. The editor does not require account registration or a login.
+ADONI KAYA (અડોણી કાયા) is a free Gujarati online platform for creating
+Shradhanjali cards, Besna cards, Gujarati memorial cards, and anniversary
+remembrance cards. It works in a browser: users can choose a template, enter
+card details, add and crop a photograph, add family names, preview the design,
+and download a PNG, JPG, or PDF. An account or login is not required.
 
 Privacy:
 Card details and photographs are processed in the user's browser. The application
 does not upload card details or photographs to an ADONI KAYA application server.
-A card draft may be stored in browser localStorage so work can be restored.
+A draft containing card details and a cropped photograph may be saved in browser
+localStorage. A temporary sessionStorage marker is used for gallery navigation.
+The deployment workflow does not configure optional Google Apps Script analytics.
+Gujarati fonts are requested from Google Fonts, and GitHub Pages may process
+technical request information such as hosting logs.
 
 Primary website:
 https://adonikaya.github.io/ADONI_KAYA/
@@ -17,7 +21,7 @@ https://adonikaya.github.io/ADONI_KAYA/
 Primary services:
 - Gujarati Shradhanjali cards
 - Gujarati Besna cards
-- Gujarati memorial and invitation card templates
+- Gujarati memorial cards and anniversary remembrance cards
 - Browser-based PNG, JPG, and PDF exports
 
 Public pages:
@@ -25,4 +29,9 @@ Public pages:
 - Shradhanjali maker: https://adonikaya.github.io/ADONI_KAYA/shradhanjali-maker/
 - Besna maker: https://adonikaya.github.io/ADONI_KAYA/besna-card-maker/
 - Template gallery: https://adonikaya.github.io/ADONI_KAYA/gallery/
+- Gujarati remembrance quotes: https://adonikaya.github.io/ADONI_KAYA/quotes/
 - Privacy policy: https://adonikaya.github.io/ADONI_KAYA/privacy-policy/
+
+Crawler files:
+- Robots: https://adonikaya.github.io/ADONI_KAYA/robots.txt
+- Sitemap: https://adonikaya.github.io/ADONI_KAYA/sitemap.xml
